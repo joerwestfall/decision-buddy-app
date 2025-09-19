@@ -1,0 +1,7 @@
+{
+  "name": "Decision Buddy",
+  "description": "An app to help you combat decision fatigue by tracking your daily choices, getting quick feedback from friends on polls, and automating low-stakes decisions. Log choices, see your trends, and lean on your crew when you need a little help.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}

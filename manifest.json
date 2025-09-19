@@ -1,0 +1,26 @@
+{
+  "name": "Decision Buddy",
+  "short_name": "Buddy",
+  "description": "An app to help you combat decision fatigue by tracking your daily choices, getting quick feedback from friends on polls, and automating low-stakes decisions. Log choices, see your trends, and lean on your crew when you need a little help.",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#fdf2f8",
+  "theme_color": "#ec4899",
+  "icons": [
+    {
+      "src": "/vite.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "/icons/icon-192x192.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "/icons/icon-512x512.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ]
+}

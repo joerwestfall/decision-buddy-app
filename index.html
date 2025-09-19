@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#ec4899">
+    <link rel="manifest" href="/manifest.json" />
+    <link rel="apple-touch-icon" href="/icons/icon-192x192.png">
+    <title>Decision Buddy</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/recharts/umd/Recharts.min.js"></script>
+<script type="importmap">
+{
+  "imports": {
+    "react/": "https://aistudiocdn.com/react@^19.1.1/",
+    "react": "https://aistudiocdn.com/react@^19.1.1",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.1.1/",
+    "recharts": "https://aistudiocdn.com/recharts@^3.2.0",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.20.0"
+  }
+}
+</script>
+<style>
+    :root {
+        --c-bg: #fdf2f8; /* pink-50 */
+        --c-text: #374151; /* gray-800 */
+        --c-text-soft: #6b7280; /* gray-500 */
+        --c-primary: #ec4899; /* pink-500 */
+        --c-primary-hover: #db2777; /* pink-600 */
+        --c-primary-light: #fce7f3; /* pink-100 */
+        --c-primary-dark: #be185d; /* pink-700 */
+        --c-accent: #67e8f9; /* cyan-300 */
+        --c-surface: #ffffff;
+        --c-surface-soft: #f9fafb; /* gray-50 */
+        --c-border: #fbcfe8; /* pink-200 */
+    }
+
+    body.theme-lavender {
+        --c-bg: #f5f3ff; /* violet-50 */
+        --c-primary: #8b5cf6; /* violet-500 */
+        --c-primary-hover: #7c3aed; /* violet-600 */
+        --c-primary-light: #ede9fe; /* violet-100 */
+        --c-primary-dark: #6d28d9; /* violet-700 */
+        --c-border: #ddd6fe; /* violet-200 */
+    }
+
+    body.theme-mint {
+        --c-bg: #f0fdf4; /* green-50 */
+        --c-primary: #22c55e; /* green-500 */
+        --c-primary-hover: #16a34a; /* green-600 */
+        --c-primary-light: #dcfce7; /* green-100 */
+        --c-primary-dark: #15803d; /* green-700 */
+        --c-border: #bbf7d0; /* green-200 */
+    }
+
+    body {
+        font-family: 'Fredoka One', cursive;
+        font-weight: 400; /* Fredoka One only has 400 weight */
+        background-color: var(--c-bg);
+        color: var(--c-text);
+    }
+    .font-sans {
+        font-family: 'Fredoka One', cursive !important;
+    }
+    /* Recharts text fix for custom font */
+    .recharts-text {
+        font-family: 'Fredoka One', cursive;
+    }
+</style>
+<link rel="stylesheet" href="/index.css">
+</head>
+<body class="bg-pink-50">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+    <script>
+        if ('serviceWorker' in navigator) {
+            window.addEventListener('load', () => {
+                navigator.serviceWorker.register('/sw.js')
+                    .then(registration => {
+                        console.log('ServiceWorker registration successful with scope: ', registration.scope);
+                    })
+                    .catch(err => {
+                        console.log('ServiceWorker registration failed: ', err);
+                    });
+            });
+        }
+    </script>
+</body>
+</html>
